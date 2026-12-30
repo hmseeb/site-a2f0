@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cedar Bend Garden Care">
+  <path d="M0 0h64v48L48 64H0z" fill="#1f3417"/>
+  <path d="M32 50V22" stroke="#f8f2e5" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M32 30c-9 0-14-6-14-14 9 0 14 5 14 14z" fill="#f8f2e5"/>
+  <path d="M32 38c8 0 13-5 13-13-8 0-13 5-13 13z" fill="#c9a37d"/>
+</svg>
