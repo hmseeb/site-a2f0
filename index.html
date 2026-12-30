@@ -14,11 +14,61 @@
   <meta property="og:image" content="assets/garden.png">
   <meta property="og:locale" content="en_US">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  
+  
+  <style data-gsb-fonts>
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/gsb/fonts/fraunces-latin-05b7108d97.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/gsb/fonts/fraunces-latin-05b7108d97.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/gsb/fonts/karla-latin-133e34434c.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/gsb/fonts/karla-latin-133e34434c.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/gsb/fonts/karla-latin-133e34434c.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<link rel="preload" href="/assets/gsb/fonts/fraunces-latin-05b7108d97.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/gsb/fonts/karla-latin-133e34434c.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="style" href="styles.css">
+<link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
+<link rel="preload" as="image" href="/assets/gsb/img/garden-3a9c539d80-800.webp" imagesrcset="/assets/gsb/img/garden-3a9c539d80-480.webp 480w, /assets/gsb/img/garden-3a9c539d80-800.webp 800w, /assets/gsb/img/garden-3a9c539d80-1200.webp 1200w, /assets/gsb/img/garden-3a9c539d80-1600.webp 1600w" imagesizes="min(100vw, 1600px)" fetchpriority="high">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,7 +81,7 @@
     <div class="wrap site-header__inner">
       <a class="brand" href="#top">
         <span class="brand__mark">
-          <img src="assets/logo-160.png" width="160" height="160" alt="Cedar Bend Garden Care emblem">
+          <img src="/assets/gsb/img/logo-160-892a941f43-160.webp" width="160" height="160" alt="Cedar Bend Garden Care emblem" srcset="/assets/gsb/img/logo-160-892a941f43-160.webp 160w" sizes="160px" decoding="async" loading="lazy">
         </span>
         <span class="brand__name">Cedar Bend <span>Garden Care</span></span>
       </a>
@@ -66,7 +116,7 @@
         <figure class="hero__media">
           <picture>
             <source type="image/webp" srcset="assets/garden-900.webp 900w, assets/garden-1600.webp 1600w" sizes="(min-width: 861px) 62vw, 100vw">
-            <img src="assets/garden.png" width="1672" height="941" alt="A Cedar Mill garden in warm evening light, with layered green planting around a path." fetchpriority="high" decoding="async">
+            <img src="/assets/gsb/img/garden-3a9c539d80-800.webp" width="1672" height="941" alt="A Cedar Mill garden in warm evening light, with layered green planting around a path." fetchpriority="high" decoding="async" srcset="/assets/gsb/img/garden-3a9c539d80-480.webp 480w, /assets/gsb/img/garden-3a9c539d80-800.webp 800w, /assets/gsb/img/garden-3a9c539d80-1200.webp 1200w, /assets/gsb/img/garden-3a9c539d80-1600.webp 1600w" sizes="min(100vw, 1600px)">
           </picture>
         </figure>
       </div>
@@ -100,7 +150,7 @@
             <p class="bed__note"><strong>Choose this if:</strong> your garden is already planted and you would like to keep it that way.</p>
           </div>
           <figure class="bed__media bed__media--wide">
-            <img src="https://images.pexels.com/photos/5163443/pexels-photo-5163443.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" width="1880" height="1253" loading="lazy" decoding="async" alt="Hand pruners at work on a leafy shrub in a residential garden.">
+            <img src="/assets/gsb/img/pexels-photo-5163443-240c07020f-800.webp" width="1880" height="1253" loading="lazy" decoding="async" alt="Hand pruners at work on a leafy shrub in a residential garden." srcset="/assets/gsb/img/pexels-photo-5163443-240c07020f-480.webp 480w, /assets/gsb/img/pexels-photo-5163443-240c07020f-800.webp 800w, /assets/gsb/img/pexels-photo-5163443-240c07020f-1200.webp 1200w, /assets/gsb/img/pexels-photo-5163443-240c07020f-1600.webp 1600w" sizes="(min-width: 900px) min(50vw, 1600px), min(100vw, 1600px)">
           </figure>
         </div>
       </article>
@@ -110,7 +160,7 @@
           <figure class="bed__media bed__media--tall">
             <picture>
               <source type="image/webp" srcset="assets/work-1100.webp">
-              <img src="assets/work.png" width="1536" height="1024" loading="lazy" decoding="async" alt="Planting work at a garden bed: fresh soil and young plants being set into place.">
+              <img src="/assets/gsb/img/work-7faf83875b-800.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Planting work at a garden bed: fresh soil and young plants being set into place." srcset="/assets/gsb/img/work-7faf83875b-480.webp 480w, /assets/gsb/img/work-7faf83875b-800.webp 800w, /assets/gsb/img/work-7faf83875b-1200.webp 1200w, /assets/gsb/img/work-7faf83875b-1536.webp 1536w" sizes="(min-width: 900px) min(50vw, 1536px), min(100vw, 1536px)">
             </picture>
           </figure>
           <div class="bed__text">
@@ -176,7 +226,7 @@
           <h2 id="faq-title">Questions people ask</h2>
           <p>What to know before you ask for garden care in Cedar Mill.</p>
           <figure class="faq__media">
-            <img src="https://images.pexels.com/photos/35224519/pexels-photo-35224519.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" width="1880" height="1253" loading="lazy" decoding="async" alt="A pile of raked autumn leaves gathered on a lawn at the end of the season.">
+            <img src="/assets/gsb/img/pexels-photo-35224519-6f239baa2c-800.webp" width="1880" height="1253" loading="lazy" decoding="async" alt="A pile of raked autumn leaves gathered on a lawn at the end of the season." srcset="/assets/gsb/img/pexels-photo-35224519-6f239baa2c-480.webp 480w, /assets/gsb/img/pexels-photo-35224519-6f239baa2c-800.webp 800w, /assets/gsb/img/pexels-photo-35224519-6f239baa2c-1200.webp 1200w, /assets/gsb/img/pexels-photo-35224519-6f239baa2c-1600.webp 1600w" sizes="(min-width: 900px) min(50vw, 1600px), min(100vw, 1600px)">
           </figure>
         </div>
 
@@ -279,7 +329,7 @@
     <section class="closing" aria-labelledby="closing-title">
       <div class="closing__scene">
         <div class="closing__panel">
-          <img class="closing__logo" src="assets/logo-320.png" width="320" height="320" loading="lazy" decoding="async" alt="Cedar Bend Garden Care logo">
+          <img class="closing__logo" src="/assets/gsb/img/logo-320-0894c29858-320.webp" width="320" height="320" loading="lazy" decoding="async" alt="Cedar Bend Garden Care logo" srcset="/assets/gsb/img/logo-320-0894c29858-320.webp 320w" sizes="320px">
           <h2 id="closing-title">Let us talk about your garden.</h2>
           <p>Maintenance, planting or a seasonal cleanup — in Cedar Mill, Oregon.</p>
           <div class="closing__actions">
@@ -288,7 +338,7 @@
           </div>
         </div>
         <figure class="closing__media">
-          <img src="https://images.pexels.com/photos/40105733/pexels-photo-40105733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" width="1880" height="1253" loading="lazy" decoding="async" alt="A residential garden with flowering shrubs in warm evening light beside a house.">
+          <img src="/assets/gsb/img/pexels-photo-40105733-479ffe63f7-800.webp" width="1880" height="1253" loading="lazy" decoding="async" alt="A residential garden with flowering shrubs in warm evening light beside a house." srcset="/assets/gsb/img/pexels-photo-40105733-479ffe63f7-480.webp 480w, /assets/gsb/img/pexels-photo-40105733-479ffe63f7-800.webp 800w, /assets/gsb/img/pexels-photo-40105733-479ffe63f7-1200.webp 1200w, /assets/gsb/img/pexels-photo-40105733-479ffe63f7-1600.webp 1600w" sizes="(min-width: 900px) min(50vw, 1600px), min(100vw, 1600px)">
         </figure>
       </div>
     </section>
@@ -298,7 +348,7 @@
   <footer class="site-footer">
     <div class="wrap site-footer__inner">
       <div class="site-footer__brand">
-        <img src="assets/logo-160.png" width="160" height="160" loading="lazy" alt="Cedar Bend Garden Care emblem">
+        <img src="/assets/gsb/img/logo-160-892a941f43-160.webp" width="160" height="160" loading="lazy" alt="Cedar Bend Garden Care emblem" srcset="/assets/gsb/img/logo-160-892a941f43-160.webp 160w" sizes="160px" decoding="async">
         <p><strong>Cedar Bend Garden Care</strong><br>Residential garden maintenance, planting and seasonal cleanups in Cedar Mill, Oregon.</p>
       </div>
 
